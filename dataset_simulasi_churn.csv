@@ -1,0 +1,1029 @@
+id_pelanggan,lama_langganan_bulan,tagihan_bulanan,jumlah_keluhan,pemakaian_data_gb,jenis_kontrak,metode_bayar,status
+C00419,21,371000.0,0,32.2,Tahunan,Tunai,Bertahan
+C00599,42,409000.0,1,29.6,Dua Tahun,Tunai,Bertahan
+C00663,23,258000.0,1,33.5,Bulanan,E-Wallet,Bertahan
+C00322,21,99000.0,3,33.3,Dua Tahun,Tunai,Bertahan
+C00180,30,53000.0,2,11.6,Bulanan,Tunai,Bertahan
+C00957,35,492000.0,2,23.9,Tahunan,Tunai,Bertahan
+C00010,11,492000.0,1,28.0,Bulanan,E-Wallet,Churn
+C00620,12,314000.0,1,31.3,Dua Tahun,E-Wallet,Bertahan
+C00807,20,287000.0,5,4.5,Bulanan,Transfer,Churn
+C00263,42,222000.0,1,31.9,Bulanan,E-Wallet,Bertahan
+C00320,53,291000.0,3,27.4,Bulanan,Transfer,Bertahan
+C00099,1,394000.0,0,17.2,Bulanan,E-Wallet,Churn
+C00187,21,128000.0,1,15.2,Bulanan,Tunai,Bertahan
+C00972,24,211000.0,2,29.8,Tahunan,,Bertahan
+C00109,14,209000.0,2,21.9,Bulanan,Transfer,Churn
+C00912,49,147000.0,0,31.5,Bulanan,E-Wallet,Bertahan
+C00721,17,393000.0,0,18.3,Bulanan,E-Wallet,Bertahan
+C00424,10,461000.0,3,22.2,Tahunan,Tunai,Churn
+C00508,30,79000.0,3,28.7,Tahunan,Transfer,Bertahan
+C00729,1,380000.0,2,19.8,Bulanan,Transfer,Churn
+C00672,45,52000.0,6,48.4,Dua Tahun,Transfer,Churn
+C00438,71,417000.0,2,25.4,Dua Tahun,Tunai,Bertahan
+C00753,46,182000.0,2,8.7,Dua Tahun,Transfer,Bertahan
+C00749,11,101000.0,3,14.2,Bulanan,Tunai,Churn
+C00223,63,303000.0,1,21.5,Bulanan,E-Wallet,Bertahan
+C00466,30,105000.0,3,25.4,Tahunan,Tunai,Bertahan
+C00164,71,380000.0,1,12.0,Bulanan,Transfer,Churn
+C00931,4,118000.0,2,31.5,Dua Tahun,,Bertahan
+C00811,25,461000.0,1,19.1,Tahunan,Tunai,Bertahan
+C00969,28,306000.0,3,27.8,Bulanan,Tunai,Churn
+C00061,57,251000.0,0,26.6,Dua Tahun,,Bertahan
+C00025,32,460000.0,3,17.2,Bulanan,E-Wallet,Churn
+C00923,54,91000.0,3,18.9,Bulanan,Tunai,Bertahan
+C00883,19,237000.0,1,2.7,Bulanan,Tunai,Churn
+C00619,34,64000.0,1,21.5,Bulanan,Transfer,Bertahan
+C00490,44,,2,,Bulanan,Transfer,Bertahan
+C00337,14,68000.0,0,27.8,Bulanan,Tunai,Bertahan
+C00695,53,176000.0,1,25.1,Dua Tahun,E-Wallet,Bertahan
+C00643,43,151000.0,2,17.3,Dua Tahun,Tunai,Bertahan
+C00169,68,339000.0,2,27.3,Tahunan,Tunai,Bertahan
+C00026,48,121000.0,0,19.6,Bulanan,E-Wallet,Bertahan
+C00668,4,105000.0,1,1.0,Bulanan,E-Wallet,Bertahan
+C00493,48,105000.0,2,28.6,Dua Tahun,E-Wallet,Bertahan
+C00604,58,477000.0,1,52.1,Dua Tahun,E-Wallet,Bertahan
+C00985,15,62000.0,1,32.1,Tahunan,E-Wallet,Bertahan
+C00369,50,200000.0,1,15.8,Bulanan,E-Wallet,Bertahan
+C00717,27,195000.0,2,22.6,Bulanan,Tunai,Bertahan
+C00325,46,392000.0,3,15.0,Bulanan,Tunai,Bertahan
+C00329,39,256000.0,2,29.4,Bulanan,Transfer,Bertahan
+C00745,48,60000.0,1,28.5,Tahunan,Tunai,Bertahan
+C00515,23,263000.0,2,22.3,Dua Tahun,E-Wallet,Bertahan
+C00984,46,,2,37.4,Tahunan,E-Wallet,Churn
+C00197,35,125000.0,2,39.4,Tahunan,Tunai,Bertahan
+C00141,31,336000.0,1,20.7,Tahunan,Transfer,Bertahan
+C00139,54,369000.0,1,41.0,Bulanan,Transfer,Churn
+C00014,6,312000.0,2,22.8,Bulanan,E-Wallet,Churn
+C00992,67,56000.0,1,18.7,Bulanan,Transfer,Bertahan
+C00826,29,204000.0,2,,Dua Tahun,E-Wallet,Bertahan
+C00335,22,483000.0,2,17.5,Dua Tahun,Tunai,Churn
+C00421,10,139000.0,0,21.8,Tahunan,E-Wallet,Bertahan
+C00978,1,356000.0,2,10.7,Dua Tahun,E-Wallet,Bertahan
+C00963,64,472000.0,3,8.7,Dua Tahun,Transfer,Churn
+C00661,29,102000.0,2,28.7,Dua Tahun,Transfer,Bertahan
+C00680,48,292000.0,1,45.2,Bulanan,E-Wallet,Bertahan
+C00509,67,372000.0,0,29.6,Bulanan,Tunai,Bertahan
+C00286,4,187000.0,1,26.6,Tahunan,Transfer,Bertahan
+C00455,10,69000.0,0,19.5,Dua Tahun,Transfer,Bertahan
+C00397,38,273000.0,1,29.0,Bulanan,Tunai,Churn
+C00571,5,,1,45.4,Tahunan,Tunai,Bertahan
+C00526,500,83000.0,0,,Bulanan,Transfer,Bertahan
+C00114,23,70000.0,1,31.2,Bulanan,E-Wallet,Churn
+C00996,38,486000.0,2,18.8,Bulanan,Transfer,Churn
+C00257,17,410000.0,3,37.6,Bulanan,Transfer,Churn
+C00479,55,71000.0,2,15.8,Dua Tahun,Tunai,Bertahan
+C00953,31,266000.0,1,15.8,Tahunan,E-Wallet,Bertahan
+C00035,34,,1,30.0,Tahunan,Transfer,Bertahan
+C00054,17,246000.0,0,16.2,Dua Tahun,E-Wallet,Bertahan
+C00654,27,210000.0,1,25.4,Bulanan,,Bertahan
+C00914,35,460000.0,1,27.6,Bulanan,E-Wallet,Churn
+C00095,65,418000.0,1,1.0,Tahunan,E-Wallet,Bertahan
+C00147,51,169000.0,1,38.7,Dua Tahun,E-Wallet,Bertahan
+C00554,33,321000.0,3,15.0,Bulanan,E-Wallet,Churn
+C00628,63,91000.0,1,26.5,Tahunan,Tunai,Bertahan
+C00233,1,313000.0,3,31.5,Bulanan,E-Wallet,Churn
+C00797,63,354000.0,0,30.8,Bulanan,E-Wallet,Bertahan
+C00703,62,148000.0,3,27.8,Dua Tahun,Transfer,Bertahan
+C00400,64,228000.0,3,18.6,Dua Tahun,Transfer,Bertahan
+C00373,50,82000.0,0,42.5,Bulanan,E-Wallet,Bertahan
+C00664,23,326000.0,1,24.9,Bulanan,E-Wallet,Churn
+C00799,17,493000.0,1,1.0,Tahunan,Tunai,Churn
+C00285,59,267000.0,1,34.7,Tahunan,Tunai,Bertahan
+C00734,18,455000.0,1,34.4,Tahunan,E-Wallet,Churn
+C00865,66,481000.0,2,31.4,Dua Tahun,E-Wallet,Bertahan
+C00841,53,138000.0,1,15.0,Tahunan,,Bertahan
+C00229,25,254000.0,2,35.5,Tahunan,Transfer,Bertahan
+C00822,27,357000.0,2,20.3,Bulanan,Transfer,Churn
+C00723,43,328000.0,0,33.9,Bulanan,Tunai,Bertahan
+C00105,62,353000.0,1,24.9,Bulanan,Tunai,Bertahan
+C00527,57,,1,16.3,Bulanan,Tunai,Churn
+C00738,59,356000.0,3,32.0,Dua Tahun,,Bertahan
+C00126,34,482000.0,2,37.1,Bulanan,E-Wallet,Bertahan
+C00505,25,152000.0,5,37.8,Bulanan,Tunai,Churn
+C00100,72,207000.0,5,16.2,Bulanan,E-Wallet,Churn
+C00939,56,,0,19.4,Bulanan,E-Wallet,Bertahan
+C00346,12,218000.0,2,,Dua Tahun,Transfer,Churn
+C00535,20,334000.0,1,29.8,Bulanan,E-Wallet,Churn
+C00420,39,246000.0,2,22.2,Bulanan,Tunai,Bertahan
+C00700,15,342000.0,3,27.6,Bulanan,Tunai,Churn
+C00306,36,321000.0,0,24.3,Tahunan,E-Wallet,Bertahan
+C00557,70,217000.0,2,36.7,Bulanan,E-Wallet,Bertahan
+C00904,33,430000.0,0,39.0,Tahunan,Tunai,Bertahan
+C00254,26,164000.0,1,20.8,Tahunan,E-Wallet,Bertahan
+C00221,70,315000.0,3,14.7,Dua Tahun,Tunai,Bertahan
+C00651,40,223000.0,0,,Bulanan,,Bertahan
+C00558,12,,1,28.1,Bulanan,Tunai,Churn
+C00446,9,84000.0,1,19.4,Tahunan,Tunai,Bertahan
+C00622,1,319000.0,1,44.6,Bulanan,Transfer,Churn
+C00298,57,389000.0,3,6.7,Bulanan,Transfer,Churn
+C00588,66,183000.0,2,22.6,Bulanan,Tunai,Bertahan
+C00933,28,336000.0,2,20.5,Dua Tahun,Transfer,Bertahan
+C00111,6,133000.0,2,21.9,Tahunan,E-Wallet,Bertahan
+C00486,28,126000.0,2,28.1,Dua Tahun,Transfer,Bertahan
+C00027,72,273000.0,2,22.1,Dua Tahun,Transfer,Bertahan
+C00058,63,194000.0,1,41.3,Tahunan,Tunai,Bertahan
+C00047,60,436000.0,0,12.8,Tahunan,E-Wallet,Bertahan
+C00853,71,333000.0,0,28.4,Bulanan,Transfer,Bertahan
+C00508,30,79000.0,3,28.7,Tahunan,Transfer,Bertahan
+C00759,14,345000.0,5,42.3,Bulanan,E-Wallet,Churn
+C00260,29,,0,24.7,Bulanan,E-Wallet,Bertahan
+C00272,66,,0,21.7,Bulanan,,Bertahan
+C00805,7,463000.0,2,26.3,Bulanan,Transfer,Churn
+C00044,15,489000.0,2,23.8,Bulanan,E-Wallet,Churn
+C00109,14,209000.0,2,21.9,Bulanan,Transfer,Churn
+C00064,20,370000.0,0,29.1,Bulanan,Transfer,Churn
+C00566,36,333000.0,1,15.7,Bulanan,Tunai,Churn
+C00830,7,439000.0,2,19.5,Bulanan,E-Wallet,Churn
+C00039,61,479000.0,0,16.9,Bulanan,E-Wallet,Bertahan
+C00453,64,66000.0,2,34.6,Bulanan,Tunai,Bertahan
+C00171,56,286000.0,1,18.0,Bulanan,E-Wallet,Bertahan
+C00436,34,160000.0,3,27.5,Bulanan,Tunai,Churn
+C00944,26,90000.0,2,31.9,Tahunan,E-Wallet,Bertahan
+C00732,3,355000.0,1,17.6,Dua Tahun,Tunai,Bertahan
+C00568,24,298000.0,1,38.2,Dua Tahun,Tunai,Bertahan
+C00481,54,88000.0,3,19.8,Dua Tahun,Tunai,Bertahan
+C00779,45,60000.0,4,18.3,Bulanan,Transfer,Churn
+C00485,61,372000.0,3,26.6,Tahunan,Tunai,Bertahan
+C00503,39,136000.0,0,1.0,Dua Tahun,Transfer,Bertahan
+C00980,5,91000.0,0,8.3,Bulanan,Transfer,Bertahan
+C00154,36,387000.0,1,38.8,Bulanan,E-Wallet,Bertahan
+C00997,51,310000.0,2,39.5,Bulanan,E-Wallet,Bertahan
+C00352,46,148000.0,3,15.5,Bulanan,Transfer,Bertahan
+C00564,68,281000.0,1,20.4,Bulanan,Transfer,Bertahan
+C00601,41,460000.0,3,46.4,Bulanan,E-Wallet,Churn
+C00172,23,392000.0,2,39.8,Bulanan,E-Wallet,Churn
+C00453,64,66000.0,2,34.6,Bulanan,Tunai,Bertahan
+C00327,50,86000.0,0,22.8,Bulanan,Tunai,Bertahan
+C00062,34,431000.0,3,15.8,Tahunan,Transfer,Churn
+C00975,2,,4,26.6,Tahunan,E-Wallet,Churn
+C00165,27,380000.0,0,30.4,Bulanan,E-Wallet,Churn
+C00710,55,188000.0,0,37.5,Bulanan,E-Wallet,Bertahan
+C00772,22,52000.0,2,36.3,Dua Tahun,Transfer,Bertahan
+C00570,13,201000.0,1,15.3,Bulanan,Transfer,Churn
+C00351,22,477000.0,1,34.7,Bulanan,Tunai,Churn
+C00278,59,392000.0,2,26.3,Bulanan,E-Wallet,Bertahan
+C00602,3,64000.0,-1,24.8,Bulanan,E-Wallet,Bertahan
+C00648,25,360000.0,1,28.0,Tahunan,Transfer,Bertahan
+C00356,55,363000.0,1,16.6,Tahunan,E-Wallet,Bertahan
+C00345,36,,2,33.2,Tahunan,Tunai,Bertahan
+C00656,14,474000.0,0,10.6,Dua Tahun,Tunai,Bertahan
+C00110,61,206000.0,1,21.6,Bulanan,E-Wallet,Bertahan
+C00657,23,62000.0,0,34.7,Bulanan,E-Wallet,Bertahan
+C00319,67,409000.0,2,36.6,Dua Tahun,E-Wallet,Bertahan
+C00652,-3,122000.0,4,26.4,Bulanan,E-Wallet,Churn
+C00206,57,85000.0,3,12.6,Bulanan,Tunai,Bertahan
+C00614,32,209000.0,2,22.7,Tahunan,E-Wallet,Bertahan
+C00149,26,225000.0,1,32.1,Tahunan,Transfer,Bertahan
+C00874,34,87000.0,1,40.7,Bulanan,Transfer,Bertahan
+C00238,44,373000.0,1,21.4,Tahunan,Transfer,Bertahan
+C00621,46,394000.0,4,25.8,Bulanan,Transfer,Churn
+C00271,29,58000.0,1,23.5,Dua Tahun,Transfer,Bertahan
+C00545,7,183000.0,1,15.1,Bulanan,Transfer,Bertahan
+C00735,34,189000.0,2,19.5,Bulanan,Transfer,Bertahan
+C00024,37,252000.0,1,7.5,Bulanan,Tunai,Bertahan
+C00542,14,73000.0,3,33.3,Tahunan,Transfer,Churn
+C00129,47,106000.0,3,33.1,Tahunan,E-Wallet,Bertahan
+C00803,3,88000.0,2,19.6,Bulanan,Transfer,Churn
+C00217,40,60000.0,2,26.8,Bulanan,Transfer,Bertahan
+C00597,43,369000.0,0,25.2,Bulanan,Transfer,Churn
+C00456,21,396000.0,3,39.5,Dua Tahun,Tunai,Bertahan
+C00467,38,487000.0,1,22.7,Bulanan,Tunai,Churn
+C00758,2,499000.0,1,32.4,Bulanan,Tunai,Churn
+C00873,8,222000.0,1,29.4,Bulanan,Tunai,Churn
+C00245,61,353000.0,1,,Bulanan,Transfer,Bertahan
+C00120,13,131000.0,0,,Tahunan,,Bertahan
+C00205,35,144000.0,2,23.3,Bulanan,Transfer,Bertahan
+C00559,18,174000.0,2,12.1,Dua Tahun,E-Wallet,Bertahan
+C00890,71,391000.0,0,10.5,Tahunan,E-Wallet,Bertahan
+C00870,27,205000.0,1,26.2,Bulanan,Transfer,Bertahan
+C00800,51,60000.0,5,21.8,Tahunan,Tunai,Bertahan
+C00135,11,132000.0,3,27.3,Dua Tahun,Transfer,Bertahan
+C00708,37,250000.0,2,23.5,Bulanan,E-Wallet,Churn
+C00016,10,404000.0,2,33.4,Dua Tahun,Transfer,Bertahan
+C00660,1,356000.0,1,23.3,Bulanan,E-Wallet,Churn
+C00160,23,474000.0,1,23.4,Dua Tahun,Transfer,Bertahan
+C00783,48,79000.0,1,,Bulanan,Tunai,Churn
+C00458,19,140000.0,2,30.6,Dua Tahun,Transfer,Bertahan
+C00867,17,495000.0,2,34.0,Dua Tahun,E-Wallet,Bertahan
+C00049,71,228000.0,4,2.6,Bulanan,Transfer,Churn
+C00611,20,288000.0,2,10.6,Bulanan,E-Wallet,Churn
+C00075,6,256000.0,2,29.8,Dua Tahun,Tunai,Bertahan
+C00173,72,128000.0,0,22.3,Dua Tahun,E-Wallet,Bertahan
+C00581,57,131000.0,2,24.2,Bulanan,E-Wallet,Bertahan
+C00366,28,368000.0,3,21.7,Bulanan,Tunai,Churn
+C00524,66,262000.0,3,17.0,Bulanan,E-Wallet,Bertahan
+C00877,70,436000.0,0,17.9,Bulanan,,Bertahan
+C00504,64,,3,38.2,Bulanan,,Churn
+C00781,53,481000.0,1,37.0,Bulanan,E-Wallet,Churn
+C00969,28,306000.0,3,27.8,Bulanan,Tunai,Churn
+C00319,67,409000.0,2,36.6,Dua Tahun,E-Wallet,Bertahan
+C00516,42,177000.0,3,1.0,Dua Tahun,Transfer,Bertahan
+C00363,36,426000.0,1,39.0,Bulanan,,Bertahan
+C00055,43,127000.0,2,37.3,Dua Tahun,E-Wallet,Bertahan
+C00725,9,368000.0,0,,Bulanan,E-Wallet,Churn
+C00098,12,98000.0,1,23.5,Bulanan,Transfer,Bertahan
+C00603,5,306000.0,1,28.2,Bulanan,Tunai,Bertahan
+C00309,39,244000.0,0,32.3,Dua Tahun,Tunai,Bertahan
+C00612,52,318000.0,3,23.2,Bulanan,E-Wallet,Churn
+C00468,54,460000.0,2,18.3,Bulanan,E-Wallet,Churn
+C00128,10,389000.0,0,29.6,Tahunan,Tunai,Bertahan
+C00815,58,195000.0,2,16.2,Dua Tahun,Tunai,Bertahan
+C00771,60,114000.0,0,24.5,Bulanan,E-Wallet,Bertahan
+C00348,58,442000.0,1,36.7,Bulanan,E-Wallet,Churn
+C00658,42,90000.0,2,33.7,Dua Tahun,E-Wallet,Bertahan
+C00143,39,62000.0,2,17.8,Bulanan,Transfer,Churn
+C00802,42,296000.0,0,29.9,Bulanan,E-Wallet,Bertahan
+C00398,8,208000.0,0,43.8,Tahunan,Tunai,Bertahan
+C00081,45,293000.0,3,22.1,Bulanan,E-Wallet,Bertahan
+C00159,18,81000.0,1,13.5,Tahunan,E-Wallet,Churn
+C00473,66,364000.0,3,20.2,Bulanan,Transfer,Churn
+C00443,12,,1,27.3,Dua Tahun,Tunai,Bertahan
+C00650,41,331000.0,1,50.3,Bulanan,Tunai,Bertahan
+C00697,1,248000.0,0,,Dua Tahun,Tunai,Bertahan
+C00827,58,413000.0,2,33.6,Tahunan,Transfer,Churn
+C00901,13,273000.0,1,40.8,Bulanan,E-Wallet,Churn
+C00684,16,491000.0,0,23.9,Tahunan,,Bertahan
+C00787,3,,1,31.2,Bulanan,Tunai,Churn
+C00514,12,394000.0,1,21.3,Tahunan,E-Wallet,Churn
+C00243,46,483000.0,2,53.8,Tahunan,Tunai,Churn
+C00295,48,342000.0,0,13.2,Bulanan,Transfer,Churn
+C00854,14,234000.0,0,12.5,Dua Tahun,E-Wallet,Bertahan
+C00644,10,99000.0,2,23.5,Bulanan,Transfer,Churn
+C00709,11,79000.0,1,31.9,Tahunan,E-Wallet,Bertahan
+C00410,31,414000.0,0,7.1,Bulanan,Tunai,Churn
+C00937,9,155000.0,1,,Dua Tahun,Transfer,Bertahan
+C00380,33,335000.0,2,10.6,Bulanan,Transfer,Churn
+C00553,6,406000.0,2,29.0,Bulanan,Tunai,Churn
+C00676,69,410000.0,1,20.1,Bulanan,Tunai,Churn
+C00492,3,311000.0,0,19.4,Tahunan,Transfer,Bertahan
+C00418,30,326000.0,1,37.6,Bulanan,E-Wallet,Churn
+C00123,2,83000.0,3,27.4,Bulanan,,Churn
+C00770,64,110000.0,3,33.0,Tahunan,E-Wallet,Bertahan
+C00899,59,,0,18.6,Tahunan,Transfer,Bertahan
+C00919,24,144000.0,2,12.7,Bulanan,Transfer,Bertahan
+C00472,6,304000.0,2,35.1,Bulanan,E-Wallet,Churn
+C00747,25,439000.0,1,37.9,Bulanan,E-Wallet,Churn
+C00413,60,84000.0,4,39.9,Bulanan,Transfer,Churn
+C00819,45,368000.0,1,25.7,Bulanan,E-Wallet,Bertahan
+C00958,8,198000.0,2,12.4,Tahunan,Transfer,Bertahan
+C00814,52,312000.0,2,26.4,Dua Tahun,Transfer,Bertahan
+C00872,65,,0,40.6,Dua Tahun,Transfer,Bertahan
+C00499,5,136000.0,1,35.7,Dua Tahun,Tunai,Bertahan
+C00408,33,225000.0,2,24.2,Bulanan,Tunai,Bertahan
+C00148,2,58000.0,3,16.3,Bulanan,E-Wallet,Churn
+C00368,12,146000.0,2,38.4,Bulanan,Tunai,Churn
+C00361,63,108000.0,1,19.8,Bulanan,Tunai,Bertahan
+C00409,28,258000.0,1,9.8,Bulanan,Transfer,Bertahan
+C00052,43,453000.0,1,38.6,Dua Tahun,Transfer,Bertahan
+C00844,46,380000.0,2,21.6,Tahunan,Transfer,Bertahan
+C00685,10,437000.0,2,30.4,Tahunan,Transfer,Churn
+C00023,11,100000.0,3,30.1,Bulanan,Tunai,Churn
+C00716,4,161000.0,0,33.5,Dua Tahun,Transfer,Bertahan
+C00871,72,493000.0,2,29.4,Tahunan,E-Wallet,Churn
+C00317,22,,1,14.6,Dua Tahun,Tunai,Bertahan
+C00210,55,149000.0,2,35.2,Bulanan,Transfer,Bertahan
+C00565,51,403000.0,1,41.5,Dua Tahun,E-Wallet,Bertahan
+C00143,39,62000.0,2,17.8,Bulanan,Transfer,Churn
+C00051,67,198000.0,0,22.2,Dua Tahun,E-Wallet,Bertahan
+C00167,37,178000.0,0,15.3,Bulanan,Tunai,Bertahan
+C00748,43,486000.0,2,47.6,Bulanan,Tunai,Churn
+C00543,40,259000.0,0,25.6,Bulanan,E-Wallet,Bertahan
+C00082,3,98000.0,1,23.7,Tahunan,Tunai,Bertahan
+C00412,62,276000.0,0,40.0,Bulanan,E-Wallet,Bertahan
+C00707,49,477000.0,4,26.6,Bulanan,Tunai,Churn
+C00926,70,312000.0,2,,Bulanan,Transfer,Bertahan
+C00067,71,443000.0,0,,Tahunan,Tunai,Bertahan
+C00592,58,319000.0,2,21.9,Bulanan,Tunai,Churn
+C00675,62,396000.0,3,15.9,Bulanan,E-Wallet,Churn
+C00290,52,120000.0,2,15.1,Dua Tahun,E-Wallet,Bertahan
+C00300,18,179000.0,1,21.5,Tahunan,Transfer,Bertahan
+C00983,38,289000.0,0,21.1,Bulanan,Tunai,Bertahan
+C00284,34,321000.0,1,26.4,Bulanan,E-Wallet,Churn
+C00448,31,353000.0,5,21.5,Dua Tahun,Transfer,Churn
+C00529,16,336000.0,4,33.5,Bulanan,Tunai,Churn
+C00065,2,108000.0,0,33.3,Bulanan,Transfer,Churn
+C00665,61,405000.0,2,32.9,Dua Tahun,E-Wallet,Bertahan
+C00265,6,175000.0,2,40.7,Bulanan,E-Wallet,Churn
+C00831,32,424000.0,1,23.5,Tahunan,Transfer,Bertahan
+C00610,34,150000.0,2,33.3,Dua Tahun,Transfer,Bertahan
+C00962,17,396000.0,4,17.6,Bulanan,Tunai,Churn
+C00021,63,435000.0,2,34.9,Bulanan,Transfer,Churn
+C00927,24,481000.0,2,37.1,Tahunan,Transfer,Churn
+C00789,16,284000.0,1,35.4,Bulanan,Transfer,Bertahan
+C00715,9,320000.0,2,27.6,Bulanan,Transfer,Churn
+C00297,6,184000.0,1,27.5,Dua Tahun,E-Wallet,Bertahan
+C00447,57,106000.0,0,12.4,Bulanan,Transfer,Bertahan
+C00548,24,296000.0,1,38.7,Bulanan,Tunai,Bertahan
+C00262,66,456000.0,2,31.7,Bulanan,Tunai,Bertahan
+C00396,64,251000.0,2,29.5,Bulanan,E-Wallet,Bertahan
+C00670,40,303000.0,5,32.7,Dua Tahun,Transfer,Bertahan
+C00596,38,153000.0,1,20.5,Tahunan,E-Wallet,Bertahan
+C00340,24,177000.0,2,30.9,Bulanan,E-Wallet,Churn
+C00586,65,106000.0,1,30.8,Bulanan,Transfer,Bertahan
+C00740,9,243000.0,3,,Tahunan,E-Wallet,Churn
+C00847,24,293000.0,2,18.7,Bulanan,E-Wallet,Bertahan
+C00189,6,481000.0,2,34.5,Dua Tahun,Tunai,Bertahan
+C00252,47,87000.0,2,31.7,Bulanan,Tunai,Bertahan
+C00072,11,95000.0,0,23.7,Tahunan,Tunai,Bertahan
+C00633,18,300000.0,1,20.9,Dua Tahun,E-Wallet,Bertahan
+C00432,1,246000.0,0,43.4,Bulanan,Tunai,Churn
+C00816,68,414000.0,0,29.2,Dua Tahun,Transfer,Bertahan
+C00889,24,64000.0,0,28.6,Tahunan,Transfer,Bertahan
+C00376,41,72000.0,0,39.0,Tahunan,E-Wallet,Bertahan
+C00769,40,378000.0,1,22.3,Bulanan,Transfer,Bertahan
+C00956,39,286000.0,0,18.6,Bulanan,Transfer,Bertahan
+C00617,56,312000.0,2,18.8,Bulanan,Tunai,Bertahan
+C00331,56,198000.0,0,19.1,Bulanan,Tunai,Bertahan
+C00404,7,311000.0,2,8.6,Bulanan,Transfer,Bertahan
+C00573,41,215000.0,0,10.3,Bulanan,Transfer,Bertahan
+C00703,62,148000.0,3,27.8,Dua Tahun,Transfer,Bertahan
+C00483,18,423000.0,3,,Tahunan,Tunai,Churn
+C00832,33,234000.0,1,10.0,Bulanan,E-Wallet,Churn
+C00843,35,455000.0,1,33.8,Bulanan,Transfer,Churn
+C00696,10,240000.0,2,32.2,Dua Tahun,Tunai,Bertahan
+C00454,39,185000.0,1,32.6,Bulanan,Tunai,Bertahan
+C00358,22,188000.0,4,41.4,Bulanan,Tunai,Churn
+C00512,27,225000.0,1,23.2,Tahunan,Transfer,Bertahan
+C00934,27,268000.0,1,24.9,Dua Tahun,Transfer,Bertahan
+C00219,11,209000.0,5,33.8,Bulanan,Transfer,Churn
+C00240,17,,1,14.3,Bulanan,Tunai,Bertahan
+C00743,47,450000.0,1,20.8,Tahunan,Tunai,Churn
+C00541,24,116000.0,1,13.3,Bulanan,Transfer,Bertahan
+C00193,64,181000.0,0,36.8,Dua Tahun,Transfer,Bertahan
+C00792,57,198000.0,0,27.1,Tahunan,Tunai,Bertahan
+C00192,50,205000.0,3,37.0,Bulanan,Tunai,Bertahan
+C00362,25,214000.0,0,42.4,Bulanan,E-Wallet,Bertahan
+C00385,19,307000.0,1,,Tahunan,Transfer,Bertahan
+C00390,51,64000.0,3,30.5,Dua Tahun,E-Wallet,Bertahan
+C00133,67,,2,15.6,Dua Tahun,Tunai,Bertahan
+C00835,44,104000.0,1,28.7,Bulanan,Tunai,Bertahan
+C00253,10,181000.0,0,47.0,Bulanan,Tunai,Bertahan
+C00690,68,233000.0,3,33.3,Bulanan,Transfer,Bertahan
+C00674,54,,2,,Dua Tahun,Tunai,Bertahan
+C00264,9,101000.0,0,41.9,Bulanan,Transfer,Bertahan
+C00071,18,144000.0,2,29.0,Tahunan,E-Wallet,Bertahan
+C00273,30,176000.0,4,12.4,Bulanan,E-Wallet,Bertahan
+C00991,66,415000.0,2,,Bulanan,Tunai,Bertahan
+C00328,40,206000.0,1,20.6,Tahunan,Tunai,Bertahan
+C00116,23,450000.0,0,48.4,Bulanan,Transfer,Churn
+C00324,58,293000.0,1,6.1,Tahunan,Transfer,Bertahan
+C00986,53,383000.0,3,22.8,Bulanan,E-Wallet,Churn
+C00682,32,287000.0,2,34.1,Bulanan,Transfer,Churn
+C00378,57,253000.0,0,28.7,Tahunan,Transfer,Bertahan
+C00756,29,476000.0,1,14.4,Tahunan,E-Wallet,Bertahan
+C00733,42,434000.0,0,29.3,Bulanan,Tunai,Bertahan
+C00794,31,70000.0,3,28.8,Bulanan,E-Wallet,Bertahan
+C00464,32,307000.0,1,25.5,Dua Tahun,E-Wallet,Bertahan
+C00784,14,456000.0,2,27.6,Tahunan,Tunai,Churn
+C00796,10,122000.0,0,20.4,Dua Tahun,Tunai,Bertahan
+C00862,44,447000.0,3,11.6,Bulanan,E-Wallet,Churn
+C00626,39,171000.0,0,,Dua Tahun,E-Wallet,Bertahan
+C00279,70,423000.0,2,23.6,Bulanan,Transfer,Bertahan
+C00806,28,,2,31.8,Dua Tahun,E-Wallet,Bertahan
+C00801,54,60000.0,2,26.4,Tahunan,Tunai,Bertahan
+C00003,58,119000.0,3,29.4,Bulanan,E-Wallet,Bertahan
+C00230,46,168000.0,1,14.3,Bulanan,Transfer,Bertahan
+C00450,15,377000.0,0,19.6,Dua Tahun,E-Wallet,Bertahan
+C00951,30,220000.0,0,,Bulanan,Tunai,Churn
+C00701,61,50000.0,4,7.5,Dua Tahun,E-Wallet,Bertahan
+C00879,67,220000.0,3,8.2,Bulanan,E-Wallet,Bertahan
+C00427,21,422000.0,1,21.5,Dua Tahun,Transfer,Bertahan
+C00200,46,323000.0,1,23.8,Dua Tahun,Transfer,Bertahan
+C00372,50,198000.0,2,34.0,Tahunan,Transfer,Bertahan
+C00881,64,139000.0,1,-20.0,Tahunan,E-Wallet,Bertahan
+C00531,11,465000.0,0,,Tahunan,Transfer,Churn
+C00066,6,329000.0,2,35.5,Dua Tahun,E-Wallet,Bertahan
+C00494,4,316000.0,2,15.1,Bulanan,E-Wallet,Churn
+C00041,71,319000.0,1,31.6,Bulanan,Transfer,Bertahan
+C00762,66,196000.0,0,24.1,Dua Tahun,Transfer,Bertahan
+C00966,24,444000.0,2,29.8,Bulanan,Tunai,Churn
+C00694,67,379000.0,0,23.1,Dua Tahun,Transfer,Bertahan
+C00519,5,166000.0,1,24.2,Bulanan,Tunai,Churn
+C00970,24,361000.0,0,32.9,Tahunan,Tunai,Churn
+C00578,3,,3,7.4,Dua Tahun,Transfer,Bertahan
+C00274,51,490000.0,4,15.1,Bulanan,Transfer,Churn
+C00713,14,344000.0,0,23.6,Bulanan,Transfer,Bertahan
+C00645,25,203000.0,0,35.6,Dua Tahun,Tunai,Bertahan
+C00511,49,248000.0,3,20.3,Bulanan,Tunai,Churn
+C00777,33,488000.0,1,14.7,Bulanan,Tunai,Bertahan
+C00178,5,259000.0,2,28.2,Tahunan,Tunai,Bertahan
+C00301,1,50000.0,2,39.8,Dua Tahun,,Bertahan
+C00038,59,338000.0,3,25.9,Bulanan,Tunai,Bertahan
+C00510,54,97000.0,4,2.5,Bulanan,Tunai,Bertahan
+C00203,48,455000.0,2,41.2,Bulanan,E-Wallet,Churn
+C00237,17,236000.0,2,26.1,Tahunan,E-Wallet,Bertahan
+C00150,22,169000.0,1,25.5,Bulanan,E-Wallet,Churn
+C00218,72,,1,16.8,Bulanan,E-Wallet,Bertahan
+C00692,60,405000.0,2,11.9,Dua Tahun,Tunai,Bertahan
+C00683,1,406000.0,0,12.4,Bulanan,Transfer,Bertahan
+C00823,33,394000.0,2,39.7,Bulanan,Tunai,Churn
+C00625,52,281000.0,1,47.3,Bulanan,Transfer,Bertahan
+C00500,66,,0,19.6,Dua Tahun,Tunai,Bertahan
+C00303,3,,3,40.6,Bulanan,Tunai,Churn
+C00878,19,237000.0,0,23.6,Dua Tahun,Tunai,Bertahan
+C00938,11,256000.0,3,,Bulanan,,Churn
+C00686,65,69000.0,1,23.3,Bulanan,Tunai,Bertahan
+C00946,46,396000.0,1,19.0,Tahunan,E-Wallet,Bertahan
+C00389,16,135000.0,1,28.1,Tahunan,Transfer,Bertahan
+C00858,24,153000.0,0,12.7,Bulanan,Transfer,Bertahan
+C00423,9,347000.0,1,28.7,Dua Tahun,Tunai,Bertahan
+C00388,59,432000.0,2,24.8,Bulanan,Tunai,Bertahan
+C00678,26,218000.0,1,10.4,Bulanan,Tunai,Churn
+C00391,47,481000.0,3,35.0,Bulanan,Tunai,Churn
+C00452,52,63000.0,4,18.6,Tahunan,Tunai,Bertahan
+C00353,47,383000.0,2,33.6,Tahunan,E-Wallet,Bertahan
+C00194,57,368000.0,1,39.4,Dua Tahun,Transfer,Bertahan
+C00236,6,442000.0,0,,Dua Tahun,E-Wallet,Bertahan
+C00460,63,,2,32.9,Bulanan,E-Wallet,Bertahan
+C00855,50,358000.0,0,33.2,Tahunan,E-Wallet,Bertahan
+C00056,58,445000.0,4,19.2,Tahunan,E-Wallet,Churn
+C00488,54,160000.0,5,31.3,Bulanan,E-Wallet,Bertahan
+C00097,23,355000.0,3,,Tahunan,Transfer,Churn
+C00142,58,191000.0,1,26.0,Bulanan,E-Wallet,Bertahan
+C00714,49,284000.0,1,42.1,Tahunan,Transfer,Bertahan
+C00882,69,58000.0,2,19.6,Tahunan,Tunai,Bertahan
+C00642,5,319000.0,2,29.8,Tahunan,E-Wallet,Churn
+C00572,43,339000.0,1,35.9,Bulanan,E-Wallet,Bertahan
+C00583,14,387000.0,0,24.0,Tahunan,E-Wallet,Bertahan
+C00121,36,99000.0,1,29.9,Bulanan,Tunai,Churn
+C00786,55,185000.0,3,28.6,Bulanan,Tunai,Bertahan
+C00579,35,345000.0,2,33.4,Bulanan,E-Wallet,Churn
+C00063,50,,7,35.4,Tahunan,Tunai,Churn
+C00776,52,475000.0,3,10.1,Bulanan,Transfer,Churn
+C00474,12,200000.0,1,35.7,Tahunan,Tunai,Bertahan
+C00415,55,123000.0,2,30.1,Bulanan,Transfer,Bertahan
+C00004,36,265000.0,2,16.2,Bulanan,Tunai,Churn
+C00059,70,89000.0,3,24.0,Bulanan,Tunai,Bertahan
+C00224,26,,2,3.5,Bulanan,Tunai,Bertahan
+C00631,53,354000.0,0,38.5,Tahunan,Transfer,Bertahan
+C00102,34,472000.0,1,11.9,Bulanan,E-Wallet,Churn
+C00737,18,234000.0,2,26.9,Bulanan,Tunai,Bertahan
+C00222,18,342000.0,3,29.2,Tahunan,E-Wallet,Churn
+C00864,37,416000.0,2,34.1,Bulanan,Tunai,Churn
+C00005,43,59000.0,3,33.3,Tahunan,Transfer,Bertahan
+C00053,52,184000.0,2,30.9,Bulanan,Tunai,Bertahan
+C00018,69,456000.0,2,,Bulanan,E-Wallet,Bertahan
+C00761,10,253000.0,0,26.3,Bulanan,,Bertahan
+C00930,12,303000.0,2,23.7,Tahunan,Tunai,Churn
+C00307,42,167000.0,2,13.3,Bulanan,Tunai,Churn
+C00891,47,66000.0,2,18.6,Dua Tahun,,Bertahan
+C00156,62,481000.0,0,16.1,Bulanan,E-Wallet,Bertahan
+C00501,14,431000.0,2,18.9,Tahunan,Tunai,Churn
+C00885,8,59000.0,3,32.0,Dua Tahun,Transfer,Bertahan
+C00915,58,90000.0,1,23.3,Tahunan,Transfer,Bertahan
+C00249,12,,0,29.7,Bulanan,E-Wallet,Bertahan
+C00250,24,357000.0,3,29.7,Dua Tahun,Tunai,Bertahan
+C00359,27,339000.0,4,32.6,Dua Tahun,Transfer,Bertahan
+C00752,28,445000.0,2,19.7,Bulanan,E-Wallet,Churn
+C00431,65,449000.0,2,13.9,Bulanan,Tunai,Bertahan
+C00442,72,148000.0,3,18.0,Tahunan,Transfer,Bertahan
+C00834,38,343000.0,2,9.5,Bulanan,Transfer,Bertahan
+C00868,37,270000.0,1,13.4,Bulanan,Transfer,Churn
+C00031,26,,1,22.1,Bulanan,Tunai,Bertahan
+C00282,11,109000.0,4,13.5,Bulanan,Tunai,Churn
+C00751,68,315000.0,4,7.9,Bulanan,Transfer,Bertahan
+C00989,6,271000.0,2,22.3,Bulanan,Transfer,Churn
+C00118,7,157000.0,3,41.2,Tahunan,Transfer,Churn
+C00791,3,130000.0,3,14.5,Dua Tahun,E-Wallet,Bertahan
+C00117,23,100000.0,1,32.2,Tahunan,E-Wallet,Bertahan
+C00532,63,421000.0,2,28.4,Bulanan,Transfer,Churn
+C00681,24,239000.0,0,22.5,Bulanan,Tunai,Bertahan
+C00292,58,53000.0,1,24.4,Tahunan,,Bertahan
+C00028,20,289000.0,2,18.7,Bulanan,Transfer,Bertahan
+C00382,41,172000.0,3,21.2,Bulanan,Transfer,Bertahan
+C00308,21,428000.0,1,36.7,Dua Tahun,Transfer,Bertahan
+C00972,24,211000.0,2,29.8,Tahunan,,Bertahan
+C00687,67,260000.0,1,20.0,Bulanan,Tunai,Bertahan
+C00201,13,354000.0,0,22.9,Bulanan,Transfer,Bertahan
+C00964,23,218000.0,2,39.2,Bulanan,Tunai,Churn
+C00386,40,170000.0,0,12.0,Bulanan,Tunai,Bertahan
+C00730,20,440000.0,2,9.2,Bulanan,Transfer,Churn
+C00677,55,116000.0,0,20.4,Tahunan,E-Wallet,Bertahan
+C00925,30,187000.0,1,32.3,Bulanan,Tunai,Bertahan
+C00813,52,61000.0,0,14.4,Tahunan,Transfer,Bertahan
+C00552,37,460000.0,2,41.6,Tahunan,Tunai,Churn
+C00315,58,242000.0,2,37.1,Bulanan,E-Wallet,Churn
+C00653,15,272000.0,0,45.1,Tahunan,Transfer,Bertahan
+C00281,36,146000.0,2,24.4,Dua Tahun,E-Wallet,Bertahan
+C00973,33,314000.0,3,,Bulanan,Transfer,Churn
+C00774,28,162000.0,0,32.6,Bulanan,E-Wallet,Churn
+C00354,65,173000.0,1,12.1,Tahunan,E-Wallet,Bertahan
+C00659,52,256000.0,0,33.2,Tahunan,Tunai,Bertahan
+C00208,65,136000.0,4,25.5,Dua Tahun,E-Wallet,Bertahan
+C00506,67,85000.0,0,14.7,Tahunan,Tunai,Bertahan
+C00782,13,393000.0,1,15.5,Dua Tahun,E-Wallet,Bertahan
+C00341,7,173000.0,3,24.4,Bulanan,Transfer,Churn
+C00155,21,447000.0,2,21.9,Dua Tahun,Transfer,Bertahan
+C00880,19,475000.0,0,24.4,Tahunan,Transfer,Bertahan
+C00569,40,226000.0,1,39.9,Tahunan,Transfer,Bertahan
+C00744,16,380000.0,2,25.0,Bulanan,E-Wallet,Churn
+C00960,21,141000.0,2,38.8,Bulanan,Tunai,Churn
+C00323,10,394000.0,2,26.1,Dua Tahun,E-Wallet,Bertahan
+C00627,26,117000.0,7,17.0,Tahunan,Transfer,Churn
+C00598,29,251000.0,2,32.9,Dua Tahun,E-Wallet,Bertahan
+C00083,13,210000.0,0,20.6,Dua Tahun,E-Wallet,Bertahan
+C00595,68,135000.0,1,15.6,Tahunan,E-Wallet,Bertahan
+C00465,46,175000.0,2,26.1,Bulanan,E-Wallet,Bertahan
+C00563,16,274000.0,2,19.9,Bulanan,Tunai,Churn
+C00334,19,266000.0,1,1.0,Bulanan,E-Wallet,Bertahan
+C00011,29,189000.0,0,27.8,Dua Tahun,Tunai,Bertahan
+C00471,61,272000.0,0,30.4,Tahunan,Tunai,Bertahan
+C00033,18,427000.0,0,10.8,Tahunan,E-Wallet,Bertahan
+C00587,38,391000.0,2,25.2,Tahunan,Tunai,Churn
+C00897,52,240000.0,3,25.1,Bulanan,E-Wallet,Bertahan
+C00383,21,171000.0,1,18.0,Dua Tahun,E-Wallet,Bertahan
+C00979,41,132000.0,1,,Bulanan,Transfer,Bertahan
+C00947,18,322000.0,2,14.7,Bulanan,Tunai,Churn
+C00921,57,344000.0,1,5.4,Dua Tahun,E-Wallet,Bertahan
+C00929,40,312000.0,4,28.3,Bulanan,Transfer,Churn
+C00379,15,329000.0,1,20.2,Bulanan,Tunai,Churn
+C00090,66,329000.0,2,18.9,Bulanan,E-Wallet,Bertahan
+C00214,26,84000.0,3,,Bulanan,E-Wallet,Churn
+C00857,63,103000.0,1,28.0,Tahunan,Tunai,Bertahan
+C00134,5,299000.0,4,31.9,Bulanan,Tunai,Churn
+C00347,42,267000.0,2,12.0,Dua Tahun,Tunai,Bertahan
+C00008,3,179000.0,2,10.7,Bulanan,Tunai,Churn
+C00821,28,327000.0,0,29.0,Tahunan,E-Wallet,Bertahan
+C00321,27,470000.0,1,23.0,Dua Tahun,Transfer,Bertahan
+C00894,68,188000.0,0,41.8,Bulanan,,Bertahan
+C00188,40,167000.0,2,27.7,Tahunan,Transfer,Bertahan
+C00305,22,165000.0,150,20.5,Bulanan,E-Wallet,Bertahan
+C00032,57,362000.0,1,6.4,Tahunan,Transfer,Bertahan
+C00624,43,360000.0,1,27.8,Tahunan,E-Wallet,Bertahan
+C00241,1,318000.0,1,32.3,Bulanan,Transfer,Churn
+C00936,9,,0,19.3,Tahunan,Transfer,Bertahan
+C00175,64,459000.0,1,34.5,Bulanan,Transfer,Bertahan
+C00246,40,246000.0,2,25.2,Bulanan,Transfer,Bertahan
+C00057,64,264000.0,4,44.6,Tahunan,Transfer,Bertahan
+C00766,20,486000.0,1,12.9,Bulanan,Tunai,Churn
+C00146,7,65000.0,2,30.0,Bulanan,Transfer,Churn
+C00091,46,119000.0,3,34.1,Bulanan,Transfer,Churn
+C00393,36,,1,29.1,Bulanan,Transfer,Bertahan
+C00311,49,137000.0,3,31.6,Dua Tahun,E-Wallet,Bertahan
+C00360,47,480000.0,1,30.2,Dua Tahun,Tunai,Bertahan
+C00094,25,447000.0,2,42.1,Bulanan,E-Wallet,Bertahan
+C00706,32,334000.0,3,22.0,Bulanan,Transfer,Bertahan
+C00876,35,379000.0,3,21.2,Bulanan,Transfer,Churn
+C00377,9,407000.0,2,31.8,Bulanan,E-Wallet,Churn
+C00244,9,80000.0,1,31.4,Bulanan,Transfer,Bertahan
+C00840,11,95000.0,2,13.1,Bulanan,Tunai,Churn
+C00088,34,261000.0,2,32.3,Dua Tahun,Tunai,Bertahan
+C00215,47,443000.0,0,32.5,Bulanan,Transfer,Bertahan
+C00447,57,106000.0,0,12.4,Bulanan,Transfer,Bertahan
+C00174,54,141000.0,0,39.7,Bulanan,Transfer,Bertahan
+C00426,37,394000.0,1,25.4,Bulanan,E-Wallet,Bertahan
+C00790,65,,0,19.1,Bulanan,Transfer,Bertahan
+C00119,56,477000.0,1,30.9,Tahunan,E-Wallet,Bertahan
+C00120,13,131000.0,0,,Tahunan,,Bertahan
+C00893,56,461000.0,2,30.8,Dua Tahun,Transfer,Bertahan
+C00001,10,123000.0,1,21.4,Bulanan,Tunai,Bertahan
+C00395,31,222000.0,0,19.1,Bulanan,Tunai,Churn
+C00402,27,434000.0,2,23.0,Tahunan,E-Wallet,Churn
+C00405,54,181000.0,0,18.9,Bulanan,Tunai,Bertahan
+C00909,56,334000.0,6,42.1,Tahunan,Transfer,Churn
+C00636,2,236000.0,1,36.7,Bulanan,E-Wallet,Churn
+C00163,30,496000.0,1,5.7,Tahunan,Transfer,Churn
+C00115,68,243000.0,1,33.0,Dua Tahun,Transfer,Bertahan
+C00151,68,123000.0,1,22.9,Dua Tahun,Transfer,Bertahan
+C00599,42,409000.0,1,29.6,Dua Tahun,Tunai,Bertahan
+C00591,68,111000.0,0,10.0,Tahunan,Tunai,Bertahan
+C00741,65,495000.0,1,32.1,Tahunan,Transfer,Bertahan
+C00369,50,200000.0,1,15.8,Bulanan,E-Wallet,Bertahan
+C00544,22,446000.0,1,14.1,Bulanan,Tunai,Churn
+C00478,37,226000.0,1,27.5,Dua Tahun,Tunai,Bertahan
+C00533,51,227000.0,1,19.5,Tahunan,Transfer,Bertahan
+C00243,46,483000.0,2,53.8,Tahunan,Tunai,Churn
+C00601,41,460000.0,3,46.4,Bulanan,E-Wallet,Churn
+C00976,1,341000.0,3,5.2,Bulanan,Transfer,Churn
+C00259,66,111000.0,3,37.3,Bulanan,Tunai,Bertahan
+C00863,19,178000.0,2,33.9,Bulanan,Transfer,Churn
+C00136,44,115000.0,0,10.3,Bulanan,,Bertahan
+C00942,68,375000.0,2,7.6,Bulanan,Transfer,Bertahan
+C00780,45,,0,11.3,Bulanan,Tunai,Bertahan
+C00593,62,483000.0,0,15.3,Dua Tahun,Transfer,Bertahan
+C00911,9,498000.0,1,36.5,Tahunan,,Churn
+C00502,27,85000.0,1,34.8,Bulanan,Transfer,Bertahan
+C00539,4,294000.0,1,20.0,Tahunan,Tunai,Churn
+C00667,44,90000.0,2,21.8,Bulanan,Tunai,Bertahan
+C00582,42,306000.0,2,26.9,Bulanan,Tunai,Churn
+C00344,3,488000.0,0,22.1,Tahunan,E-Wallet,Bertahan
+C00750,23,194000.0,0,24.6,Bulanan,E-Wallet,Bertahan
+C00726,22,285000.0,0,27.6,Bulanan,Tunai,Churn
+C00294,55,434000.0,5,22.3,Bulanan,Transfer,Churn
+C00365,14,307000.0,0,24.0,Bulanan,Transfer,Bertahan
+C00778,58,413000.0,2,26.2,Bulanan,E-Wallet,Churn
+C00015,40,286000.0,0,29.5,Bulanan,E-Wallet,Bertahan
+C00087,53,406000.0,2,19.6,Tahunan,Tunai,Bertahan
+C00371,11,141000.0,2,41.4,Bulanan,,Bertahan
+C00166,68,314000.0,2,30.6,Bulanan,Transfer,Bertahan
+C00898,41,239000.0,3,23.3,Tahunan,,Churn
+C00336,71,233000.0,1,17.9,Bulanan,Transfer,Bertahan
+C00060,10,,1,32.5,Dua Tahun,,Bertahan
+C00355,51,476000.0,1,20.4,Tahunan,Tunai,Bertahan
+C00425,62,446000.0,2,28.3,Dua Tahun,E-Wallet,Bertahan
+C00293,60,334000.0,0,21.8,Bulanan,Transfer,Bertahan
+C00042,71,352000.0,2,26.2,Bulanan,Transfer,Bertahan
+C00330,49,,4,46.1,Bulanan,Transfer,Churn
+C00615,7,157000.0,1,27.7,Bulanan,E-Wallet,Bertahan
+C00430,13,149000.0,1,20.9,Bulanan,Transfer,Bertahan
+C00080,16,189000.0,1,21.1,Bulanan,E-Wallet,Bertahan
+C00029,62,58000.0,0,19.6,Tahunan,E-Wallet,Bertahan
+C00255,7,443000.0,2,21.4,Tahunan,Tunai,Churn
+C00990,16,105000.0,0,21.3,Dua Tahun,E-Wallet,Bertahan
+C00459,6,336000.0,1,26.0,Bulanan,E-Wallet,Churn
+C00384,5,429000.0,3,,Dua Tahun,Transfer,Churn
+C00314,18,167000.0,2,27.8,Bulanan,Transfer,Churn
+C00085,32,379000.0,2,31.7,Bulanan,Tunai,Churn
+C00575,33,414000.0,1,10.4,Bulanan,Tunai,Churn
+C00137,63,331000.0,2,,Tahunan,,Churn
+C00112,43,430000.0,1,16.2,Tahunan,Tunai,Bertahan
+C00195,41,419000.0,3,33.9,Bulanan,E-Wallet,Churn
+C00179,39,475000.0,0,35.4,Bulanan,Transfer,Bertahan
+C00902,53,469000.0,4,20.4,Bulanan,Transfer,Churn
+C00497,71,78000.0,2,22.4,Bulanan,Tunai,Bertahan
+C00130,54,462000.0,1,41.3,Dua Tahun,Transfer,Bertahan
+C00338,7,100000.0,0,,Tahunan,Transfer,Bertahan
+C00609,57,,1,18.8,Dua Tahun,E-Wallet,Bertahan
+C00125,1,434000.0,1,14.5,Tahunan,Tunai,Churn
+C00977,35,381000.0,3,25.9,Tahunan,Tunai,Churn
+C00227,46,232000.0,1,18.0,Dua Tahun,Transfer,Bertahan
+C00269,49,336000.0,1,4.2,Dua Tahun,Transfer,Bertahan
+C00994,18,,2,33.8,Tahunan,E-Wallet,Churn
+C00007,52,183000.0,1,32.1,Bulanan,Tunai,Bertahan
+C00104,50,121000.0,0,19.3,Bulanan,,Bertahan
+C00594,35,86000.0,1,37.7,Bulanan,E-Wallet,Bertahan
+C00869,34,230000.0,2,36.4,Bulanan,E-Wallet,Churn
+C00669,56,351000.0,2,23.6,Bulanan,Tunai,Bertahan
+C00228,63,92000.0,2,18.3,Dua Tahun,E-Wallet,Bertahan
+C00900,52,168000.0,2,30.9,Tahunan,Tunai,Bertahan
+C00302,10,238000.0,2,31.7,Dua Tahun,,Bertahan
+C00276,5,314000.0,0,10.3,Bulanan,Transfer,Bertahan
+C00127,31,366000.0,0,36.1,Tahunan,E-Wallet,Bertahan
+C00406,45,323000.0,2,19.0,Bulanan,Transfer,Churn
+C00906,46,210000.0,2,42.7,Dua Tahun,E-Wallet,Bertahan
+C00037,68,426000.0,1,53.2,Bulanan,Transfer,Bertahan
+C00140,2,228000.0,0,36.2,Bulanan,Transfer,Bertahan
+C00304,29,129000.0,3,38.4,Bulanan,E-Wallet,Bertahan
+C00268,41,305000.0,2,18.5,Tahunan,Transfer,Bertahan
+C00534,70,75000.0,4,18.5,Dua Tahun,Tunai,Bertahan
+C00546,52,175000.0,0,21.8,Tahunan,E-Wallet,Bertahan
+C00213,6,480000.0,1,27.5,Bulanan,E-Wallet,Churn
+C00469,34,348000.0,3,11.8,Tahunan,Tunai,Bertahan
+C00199,41,267000.0,1,34.7,Bulanan,Tunai,Bertahan
+C00673,55,473000.0,3,15.2,Bulanan,Tunai,Churn
+C00528,9,252000.0,2,10.9,Bulanan,Transfer,Churn
+C00808,25,107000.0,4,10.1,Tahunan,E-Wallet,Bertahan
+C00242,3,66000.0,2,23.0,Dua Tahun,Tunai,Churn
+C00343,54,162000.0,1,17.5,Dua Tahun,Tunai,Bertahan
+C00550,50,,1,14.3,Tahunan,Tunai,Bertahan
+C00387,62,62000.0,2,19.7,Bulanan,Tunai,Bertahan
+C00875,47,288000.0,3,25.5,Bulanan,Tunai,Churn
+C00207,50,476000.0,2,30.0,Bulanan,Tunai,Churn
+C00296,20,373000.0,2,19.3,Bulanan,Transfer,Bertahan
+C00943,27,287000.0,5,19.3,Bulanan,Transfer,Churn
+C00074,49,298000.0,2,43.4,Bulanan,Transfer,Bertahan
+C00967,42,240000.0,1,39.7,Bulanan,E-Wallet,Churn
+C00105,62,353000.0,1,24.9,Bulanan,Tunai,Bertahan
+C00702,30,233000.0,3,34.6,Bulanan,Tunai,Churn
+C00724,30,164000.0,2,9.8,Bulanan,E-Wallet,Churn
+C00981,16,123000.0,3,33.1,Tahunan,Transfer,Churn
+C00017,55,95000.0,3,9.6,Tahunan,Transfer,Bertahan
+C00440,4,292000.0,2,23.6,Tahunan,Transfer,Churn
+C00092,51,,2,10.8,Tahunan,,Bertahan
+C00089,25,139000.0,3,30.4,Bulanan,Transfer,Churn
+C00451,62,152000.0,1,34.5,Bulanan,Tunai,Bertahan
+C00103,60,269000.0,1,25.6,Bulanan,Transfer,Bertahan
+C00239,27,96000.0,2,16.6,Bulanan,Tunai,Bertahan
+C00755,52,415000.0,1,32.5,Tahunan,Transfer,Churn
+C00247,19,406000.0,0,28.6,Bulanan,Transfer,Bertahan
+C00838,64,212000.0,1,47.2,Dua Tahun,Tunai,Bertahan
+C00158,16,418000.0,1,10.8,Tahunan,E-Wallet,Churn
+C00480,6,103000.0,4,15.6,Tahunan,Tunai,Churn
+C00646,27,283000.0,1,23.5,Tahunan,E-Wallet,Bertahan
+C00861,47,149000.0,2,14.7,Tahunan,E-Wallet,Bertahan
+C00837,43,289000.0,1,33.4,Bulanan,Tunai,Bertahan
+C00019,71,135000.0,1,22.7,Bulanan,Tunai,Bertahan
+C00719,26,138000.0,1,2.5,Bulanan,Transfer,Bertahan
+C00122,2,384000.0,2,13.4,Bulanan,E-Wallet,Churn
+C00851,20,345000.0,3,24.2,Bulanan,Transfer,Churn
+C00718,18,227000.0,2,11.2,Bulanan,Tunai,Churn
+C00275,60,63000.0,2,23.0,Bulanan,E-Wallet,Bertahan
+C00434,5,448000.0,2,,Bulanan,E-Wallet,Churn
+C00913,15,328000.0,2,16.4,Tahunan,Tunai,Churn
+C00312,44,471000.0,1,,Bulanan,E-Wallet,Bertahan
+C00982,63,388000.0,5,21.7,Bulanan,Transfer,Churn
+C00850,40,105000.0,2,10.7,Dua Tahun,Transfer,Bertahan
+C00547,14,498000.0,0,7.2,Dua Tahun,Transfer,Churn
+C00182,18,303000.0,3,31.5,Tahunan,Transfer,Churn
+C00185,22,286000.0,1,16.4,Bulanan,Transfer,Bertahan
+C00407,1,349000.0,2,26.7,Bulanan,E-Wallet,Churn
+C00720,53,474000.0,0,26.9,Bulanan,E-Wallet,Bertahan
+C00607,2,128000.0,3,29.4,Tahunan,Transfer,Bertahan
+C00693,56,403000.0,4,4.6,Tahunan,E-Wallet,Churn
+C00521,18,,3,25.0,Bulanan,Tunai,Churn
+C00381,69,500000.0,2,40.1,Tahunan,Transfer,Bertahan
+C00411,19,185000.0,0,27.3,Bulanan,Transfer,Bertahan
+C00635,71,383000.0,2,29.8,Tahunan,E-Wallet,Bertahan
+C00370,64,440000.0,1,26.3,Bulanan,Tunai,Churn
+C00839,33,234000.0,0,8.5,Tahunan,Tunai,Bertahan
+C00860,47,365000.0,2,25.4,Tahunan,Tunai,Bertahan
+C00768,49,352000.0,0,17.9,Bulanan,Tunai,Bertahan
+C00079,72,483000.0,2,20.6,Bulanan,Tunai,Bertahan
+C00574,29,87000.0,1,42.9,Bulanan,E-Wallet,Bertahan
+C00638,44,190000.0,1,20.9,Tahunan,E-Wallet,Bertahan
+C00608,3,325000.0,1,12.0,Dua Tahun,,Bertahan
+C00809,72,331000.0,2,19.2,Bulanan,Transfer,Bertahan
+C00050,26,113000.0,1,26.5,Dua Tahun,Transfer,Bertahan
+C00846,11,203000.0,1,13.7,Bulanan,E-Wallet,Churn
+C00940,2,412000.0,2,8.1,Bulanan,Transfer,Churn
+C00417,14,211000.0,0,11.2,Bulanan,Transfer,Bertahan
+C00757,44,65000.0,2,28.4,Bulanan,Tunai,Bertahan
+C00562,12,310000.0,0,18.4,Dua Tahun,,Bertahan
+C00068,65,487000.0,1,35.2,Dua Tahun,Tunai,Bertahan
+C00537,4,433000.0,1,32.3,Bulanan,Transfer,Bertahan
+C00078,65,359000.0,1,24.5,Bulanan,Transfer,Bertahan
+C00106,4,175000.0,2,23.5,Dua Tahun,Transfer,Churn
+C00434,5,448000.0,2,,Bulanan,E-Wallet,Churn
+C00795,71,77000.0,2,24.0,Bulanan,Transfer,Bertahan
+C00639,1,352000.0,2,35.8,Dua Tahun,Tunai,Churn
+C00560,36,348000.0,3,32.0,Bulanan,E-Wallet,Churn
+C00918,20,377000.0,1,17.2,Bulanan,,Bertahan
+C00691,18,247000.0,2,37.0,Tahunan,E-Wallet,Bertahan
+C00884,23,238000.0,0,3.5,Tahunan,Transfer,Bertahan
+C00955,24,431000.0,0,40.0,Dua Tahun,Tunai,Bertahan
+C00886,63,269000.0,3,15.4,Bulanan,Transfer,Bertahan
+C00736,2,391000.0,2,29.2,Bulanan,Transfer,Churn
+C00793,66,236000.0,0,15.4,Bulanan,Tunai,Bertahan
+C00491,63,316000.0,0,28.5,Bulanan,Tunai,Bertahan
+C00134,5,299000.0,4,31.9,Bulanan,Tunai,Churn
+C00859,35,276000.0,4,10.3,Tahunan,E-Wallet,Churn
+C00606,18,153000.0,1,34.6,Bulanan,Transfer,Bertahan
+C00364,54,379000.0,2,34.1,Bulanan,Transfer,Bertahan
+C00070,31,89000.0,3,25.8,Bulanan,Tunai,Churn
+C00549,23,,1,34.5,Tahunan,Transfer,Bertahan
+C00161,35,84000.0,0,25.3,Tahunan,Tunai,Bertahan
+C00012,67,458000.0,2,30.3,Bulanan,Transfer,Churn
+C00145,50,473000.0,1,22.1,Bulanan,Transfer,Bertahan
+C00518,7,384000.0,1,18.3,Tahunan,Transfer,Churn
+C00428,63,410000.0,2,18.5,Bulanan,Tunai,Churn
+C00640,17,94000.0,3,27.2,Bulanan,Transfer,Bertahan
+C00177,8,373000.0,1,22.2,Bulanan,E-Wallet,Churn
+C00441,52,57000.0,1,29.8,Bulanan,Transfer,Bertahan
+C00522,59,179000.0,2,27.8,Tahunan,Tunai,Bertahan
+C00887,12,250000.0,2,38.7,Dua Tahun,Transfer,Bertahan
+C00959,30,440000.0,2,9.0,Bulanan,Tunai,Churn
+C00689,20,331000.0,2,25.3,Bulanan,Transfer,Churn
+C00232,12,127000.0,1,22.1,Bulanan,Transfer,Bertahan
+C00211,39,141000.0,0,32.6,Bulanan,Tunai,Bertahan
+C00641,14,341000.0,4,28.4,Tahunan,E-Wallet,Churn
+C00144,14,275000.0,5,16.7,Tahunan,Tunai,Churn
+C00754,8,148000.0,2,36.6,Tahunan,Tunai,Bertahan
+C00520,48,155000.0,0,20.2,Bulanan,,Bertahan
+C00473,66,364000.0,3,20.2,Bulanan,Transfer,Churn
+C00299,26,392000.0,1,13.0,Bulanan,Tunai,Churn
+C00767,18,423000.0,1,,Bulanan,E-Wallet,Churn
+C00429,25,208000.0,1,34.7,Bulanan,Tunai,Churn
+C00613,38,451000.0,1,34.3,Bulanan,E-Wallet,Bertahan
+C00974,60,433000.0,2,29.5,Bulanan,Tunai,Churn
+C00954,28,,0,31.7,Tahunan,Tunai,Bertahan
+C00009,35,420000.0,3,19.5,Bulanan,Transfer,Churn
+C00157,69,418000.0,3,32.8,Dua Tahun,Transfer,Bertahan
+C00540,27,310000.0,2,30.3,Dua Tahun,Tunai,Bertahan
+C00507,22,,1,36.8,Tahunan,E-Wallet,Churn
+C00437,10,473000.0,2,11.3,Tahunan,E-Wallet,Churn
+C00267,66,,1,33.0,Bulanan,Transfer,Bertahan
+C00462,56,413000.0,4,13.6,Dua Tahun,E-Wallet,Bertahan
+C00577,62,404000.0,1,13.6,Bulanan,Tunai,Bertahan
+C00339,45,479000.0,3,12.2,Tahunan,E-Wallet,Churn
+C00256,10,359000.0,4,32.3,Tahunan,Transfer,Churn
+C00819,45,368000.0,1,25.7,Bulanan,E-Wallet,Bertahan
+C00866,24,63000.0,0,38.1,Bulanan,Transfer,Bertahan
+C00666,28,227000.0,0,11.8,Dua Tahun,E-Wallet,Bertahan
+C00561,19,161000.0,3,21.4,Dua Tahun,E-Wallet,Bertahan
+C00209,13,,0,26.9,Dua Tahun,E-Wallet,Bertahan
+C00288,58,211000.0,1,26.7,Dua Tahun,E-Wallet,Bertahan
+C00002,10,161000.0,0,36.4,Tahunan,Transfer,Bertahan
+C00342,40,432000.0,0,,Dua Tahun,Transfer,Bertahan
+C00270,70,304000.0,1,29.1,Bulanan,,Bertahan
+C00266,7,138000.0,1,7.0,Tahunan,Transfer,Bertahan
+C00829,11,62000.0,3,27.9,Bulanan,E-Wallet,Churn
+C00917,60,173000.0,1,13.5,Bulanan,Tunai,Bertahan
+C00096,2,,4,23.0,Dua Tahun,Transfer,Churn
+C00987,12,246000.0,1,4.2,Tahunan,Transfer,Bertahan
+C00043,10,305000.0,4,14.2,Bulanan,Tunai,Churn
+C00818,62,,2,38.0,Bulanan,E-Wallet,Churn
+C00497,71,78000.0,2,22.4,Bulanan,Tunai,Bertahan
+C00849,59,282000.0,0,23.9,Bulanan,Transfer,Bertahan
+C00629,2,229000.0,1,14.2,Bulanan,Transfer,Bertahan
+C00046,40,280000.0,0,10.8,Bulanan,Transfer,Bertahan
+C00162,19,336000.0,1,22.6,Tahunan,Tunai,Churn
+C00728,60,463000.0,2,22.3,Tahunan,Transfer,Bertahan
+C00630,30,164000.0,2,30.1,Bulanan,Transfer,Bertahan
+C00289,44,201000.0,1,7.0,Bulanan,Transfer,Bertahan
+C00590,68,77000.0,4,22.2,Dua Tahun,Tunai,Bertahan
+C00910,2,469000.0,5,27.5,Bulanan,Tunai,Churn
+C00971,50,107000.0,2,21.9,Bulanan,E-Wallet,Bertahan
+C00576,10,266000.0,1,31.7,Tahunan,Transfer,Bertahan
+C00316,45,366000.0,2,17.2,Bulanan,E-Wallet,Churn
+C00907,9,411000.0,0,41.9,Tahunan,Transfer,Bertahan
+C00231,16,333000.0,1,15.9,Bulanan,Tunai,Bertahan
+C00810,42,143000.0,1,1.0,Tahunan,Tunai,Bertahan
+C00699,71,305000.0,1,45.5,Bulanan,Transfer,Bertahan
+C00935,2,401000.0,1,42.6,Dua Tahun,Tunai,Bertahan
+C00712,6,171000.0,0,37.5,Bulanan,Tunai,Bertahan
+C00077,41,131000.0,2,17.3,Tahunan,Tunai,Bertahan
+C00634,2,323000.0,2,9999.0,Bulanan,Tunai,Churn
+C00993,16,226000.0,3,24.1,Bulanan,E-Wallet,Churn
+C00248,46,213000.0,1,29.2,Tahunan,Tunai,Bertahan
+C00820,28,384000.0,2,35.5,Dua Tahun,Tunai,Bertahan
+C00995,71,255000.0,0,30.7,Dua Tahun,Transfer,Bertahan
+C00477,59,,2,14.5,Tahunan,Transfer,Bertahan
+C00671,27,472000.0,2,22.5,Dua Tahun,Transfer,Bertahan
+C00086,25,266000.0,1,17.6,Bulanan,Transfer,Bertahan
+C00470,70,386000.0,2,,Bulanan,Transfer,Bertahan
+C00226,5,125000.0,0,34.8,Dua Tahun,E-Wallet,Bertahan
+C00775,60,244000.0,2,11.8,Dua Tahun,Tunai,Bertahan
+C00332,38,370000.0,0,25.1,Tahunan,E-Wallet,Bertahan
+C00234,36,266000.0,3,31.5,Bulanan,Transfer,Churn
+C00589,25,301000.0,2,,Tahunan,E-Wallet,Bertahan
+C00476,27,312000.0,0,32.8,Dua Tahun,E-Wallet,Bertahan
+C00908,17,297000.0,2,28.0,Bulanan,Transfer,Churn
+C00888,43,424000.0,1,17.8,Dua Tahun,Transfer,Churn
+C00600,29,253000.0,0,25.2,Bulanan,Tunai,Churn
+C00422,36,,2,34.6,Dua Tahun,E-Wallet,Bertahan
+C00688,54,184000.0,2,23.2,Bulanan,,Bertahan
+C00183,13,69000.0,4,30.1,Bulanan,Transfer,Churn
+C00618,48,263000.0,0,,Tahunan,Transfer,Bertahan
+C00333,30,96000.0,1,21.2,Bulanan,Transfer,Bertahan
+C00439,31,,2,28.3,Dua Tahun,Transfer,Bertahan
+C00050,26,113000.0,1,26.5,Dua Tahun,Transfer,Bertahan
+C00895,41,338000.0,0,34.6,Tahunan,Tunai,Bertahan
+C00006,44,70000.0,2,23.4,Bulanan,Tunai,Bertahan
+C00530,65,313000.0,2,10.2,Bulanan,Tunai,Bertahan
+C00235,38,253000.0,0,20.0,Bulanan,Transfer,Bertahan
+C00487,56,153000.0,2,28.2,Dua Tahun,Tunai,Bertahan
+C00922,72,358000.0,3,25.8,Tahunan,E-Wallet,Bertahan
+C00498,63,92000.0,2,,Bulanan,Tunai,Bertahan
+C00916,66,448000.0,4,20.1,Tahunan,Transfer,Churn
+C00107,36,356000.0,1,27.8,Tahunan,Transfer,Bertahan
+C00444,39,219000.0,3,10.1,Tahunan,Tunai,Bertahan
+C00489,50,282000.0,4,13.4,Dua Tahun,Tunai,Bertahan
+C00647,3,163000.0,2,23.1,Bulanan,,Bertahan
+C00013,40,429000.0,1,24.7,Dua Tahun,Transfer,Bertahan
+C00739,70,464000.0,3,40.3,Tahunan,Tunai,Bertahan
+C00727,27,76000.0,2,28.7,Dua Tahun,Tunai,Bertahan
+C00191,66,342000.0,1,1.0,Tahunan,E-Wallet,Bertahan
+C00965,38,390000.0,4,35.6,Bulanan,Tunai,Churn
+C00833,4,,2,27.2,Bulanan,E-Wallet,Churn
+C00283,56,343000.0,2,14.8,Tahunan,Tunai,Bertahan
+C00030,10,317000.0,0,21.4,Dua Tahun,Tunai,Bertahan
+C00170,32,77000.0,2,35.4,Bulanan,E-Wallet,Churn
+C00181,71,163000.0,1,20.4,Tahunan,Transfer,Bertahan
+C00101,7,125000.0,0,4.4,Bulanan,E-Wallet,Churn
+C00198,11,249000.0,3,28.8,Tahunan,E-Wallet,Bertahan
+C00496,33,420000.0,2,18.3,Bulanan,Tunai,Bertahan
+C00722,50,265000.0,5,25.0,Bulanan,E-Wallet,Churn
+C00648,25,360000.0,1,28.0,Tahunan,Transfer,Bertahan
+C00998,50,456000.0,1,36.5,Bulanan,Tunai,Churn
+C00952,59,104000.0,4,27.4,Dua Tahun,E-Wallet,Bertahan
+C00711,51,77000.0,0,40.2,Bulanan,Tunai,Bertahan
+C00374,54,99000.0,0,29.3,Tahunan,E-Wallet,Bertahan
+C00679,55,112000.0,3,15.3,Bulanan,E-Wallet,Bertahan
+C00903,41,159000.0,3,36.2,Bulanan,Tunai,Bertahan
+C00649,45,328000.0,3,28.9,Bulanan,Transfer,Churn
+C00798,65,298000.0,2,30.4,Dua Tahun,E-Wallet,Bertahan
+C00848,61,357000.0,1,20.6,Tahunan,Tunai,Bertahan
+C00461,7,316000.0,2,10.0,Bulanan,E-Wallet,Churn
+C00414,10,386000.0,3,,Tahunan,Transfer,Churn
+C00132,15,495000.0,2,,Tahunan,Transfer,Bertahan
+C00040,40,465000.0,2,26.6,Tahunan,Tunai,Bertahan
+C00435,59,419000.0,0,24.9,Bulanan,Tunai,Churn
+C00216,12,144000.0,1,32.2,Bulanan,Tunai,Churn
+C00556,70,497000.0,2,8.9,Tahunan,Tunai,Bertahan
+C00567,41,295000.0,4,21.0,Dua Tahun,Tunai,Bertahan
+C00763,37,243000.0,2,,Bulanan,Transfer,Churn
+C00475,16,255000.0,1,11.9,Bulanan,Tunai,Churn
+C00457,22,78000.0,0,12.0,Bulanan,Transfer,Bertahan
+C00812,35,171000.0,0,33.2,Bulanan,Transfer,Bertahan
+C00261,8,356000.0,2,22.9,Bulanan,Tunai,Churn
+C00817,65,223000.0,3,31.5,Bulanan,Transfer,Bertahan
+C00036,37,68000.0,0,34.8,Bulanan,Transfer,Bertahan
+C00828,58,131000.0,1,16.8,Bulanan,Transfer,Bertahan
+C00310,44,401000.0,3,30.9,Tahunan,E-Wallet,Churn
+C00277,53,367000.0,1,24.1,Bulanan,Tunai,Bertahan
+C00637,59,212000.0,1,21.0,Bulanan,E-Wallet,Bertahan
+C00655,49,415000.0,1,28.8,Tahunan,Transfer,Bertahan
+C00623,71,286000.0,0,30.5,Dua Tahun,E-Wallet,Bertahan
+C00836,59,80000.0,0,28.7,Bulanan,Tunai,Bertahan
+C00845,16,500000.0,1,19.1,Bulanan,Transfer,Churn
+C00394,36,121000.0,2,24.4,Dua Tahun,Tunai,Bertahan
+C00988,69,431000.0,0,31.6,Bulanan,E-Wallet,Bertahan
+C00108,3,467000.0,2,8.5,Bulanan,Tunai,Churn
+C00968,42,160000.0,0,21.6,Tahunan,Tunai,Bertahan
+C00525,33,303000.0,4,41.6,Dua Tahun,Transfer,Bertahan
+C00785,8,163000.0,3,20.3,Bulanan,Tunai,Churn
+C00048,35,415000.0,2,36.7,Bulanan,Tunai,Bertahan
+C00204,32,101000.0,1,28.1,Bulanan,Transfer,Bertahan
+C00948,33,178000.0,2,18.1,Bulanan,E-Wallet,Bertahan
+C00632,57,197000.0,1,31.3,Bulanan,Tunai,Bertahan
+C00022,27,492000.0,0,11.5,Dua Tahun,E-Wallet,Bertahan
+C00403,64,279000.0,0,41.1,Tahunan,Tunai,Bertahan
+C00084,15,252000.0,1,42.8,Dua Tahun,E-Wallet,Bertahan
+C00131,71,465000.0,1,23.7,Bulanan,Tunai,Churn
+C00416,45,462000.0,1,17.0,Bulanan,Tunai,Churn
+C00811,25,461000.0,1,19.1,Tahunan,Tunai,Bertahan
+C00842,45,209000.0,0,19.3,Dua Tahun,Transfer,Bertahan
+C00742,71,117000.0,0,32.9,Bulanan,Transfer,Bertahan
+C00698,2,55000.0,2,18.4,Bulanan,Transfer,Bertahan
+C00287,25,102000.0,1,,Tahunan,E-Wallet,Bertahan
+C00124,61,496000.0,0,23.9,Tahunan,Transfer,Bertahan
+C00034,49,352000.0,1,20.4,Tahunan,Transfer,Bertahan
+C01000,58,246000.0,1,,Bulanan,Tunai,Bertahan
+C00517,63,437000.0,2,23.1,Bulanan,Transfer,Churn
+C00924,65,295000.0,2,12.5,Tahunan,E-Wallet,Bertahan
+C00020,45,199000.0,1,26.4,Bulanan,E-Wallet,Bertahan
+C00949,36,325000.0,2,10.4,Bulanan,E-Wallet,Churn
+C00220,11,266000.0,1,34.3,Dua Tahun,Transfer,Churn
+C00892,12,132000.0,1,22.8,Bulanan,E-Wallet,Churn
+C00580,29,146000.0,3,29.2,Bulanan,Tunai,Bertahan
+C00482,4,105000.0,3,39.0,Bulanan,Tunai,Churn
+C00932,17,353000.0,1,34.4,Bulanan,E-Wallet,Bertahan
+C00357,8,279000.0,0,41.9,Bulanan,Tunai,Bertahan
+C00662,28,246000.0,3,24.4,Tahunan,Transfer,Churn
+C00225,55,191000.0,2,24.9,Tahunan,E-Wallet,Bertahan
+C00760,17,,2,33.3,Tahunan,Tunai,Bertahan
+C00093,54,,3,20.3,Bulanan,Transfer,Churn
+C00152,53,318000.0,3,36.3,Tahunan,Tunai,Bertahan
+C00263,42,222000.0,1,31.9,Bulanan,E-Wallet,Bertahan
+C00318,26,107000.0,0,25.0,Bulanan,E-Wallet,Bertahan
+C00449,4,142000.0,2,25.6,Tahunan,Tunai,Churn
+C00804,50,126000.0,3,13.6,Bulanan,E-Wallet,Churn
+C00746,23,,1,37.3,Bulanan,E-Wallet,Churn
+C00523,42,115000.0,1,,Bulanan,Tunai,Bertahan
+C00280,50,364000.0,5,28.1,Tahunan,E-Wallet,Bertahan
+C00584,38,352000.0,2,22.5,Tahunan,Tunai,Bertahan
+C00765,18,391000.0,2,20.3,Dua Tahun,Transfer,Bertahan
+C00605,62,386000.0,4,16.2,Bulanan,Tunai,Churn
+C00930,12,303000.0,2,23.7,Tahunan,Tunai,Churn
+C00350,57,444000.0,0,28.7,Bulanan,Tunai,Bertahan
+C00928,12,138000.0,2,23.2,Dua Tahun,E-Wallet,Bertahan
+C00375,51,311000.0,0,,Tahunan,,Bertahan
+C00401,61,226000.0,0,31.4,Tahunan,E-Wallet,Bertahan
+C00705,5,479000.0,3,9.2,Bulanan,Transfer,Churn
+C00258,23,306000.0,6,33.4,Bulanan,Tunai,Churn
+C00945,54,108000.0,1,24.4,Bulanan,E-Wallet,Bertahan
+C00852,70,223000.0,2,30.6,Bulanan,Transfer,Bertahan
+C00073,62,328000.0,2,22.6,Bulanan,Tunai,Bertahan
+C00196,67,125000.0,2,8.6,Bulanan,Tunai,Bertahan
+C00484,16,70000.0,2,31.2,Bulanan,Tunai,Churn
+C00856,38,279000.0,2,33.0,Tahunan,Transfer,Bertahan
+C00138,65,433000.0,3,27.2,Bulanan,Transfer,Churn
+C00495,46,90000.0,3,32.2,Bulanan,E-Wallet,Bertahan
+C00773,24,,3,,Dua Tahun,Tunai,Churn
+C00551,53,65000.0,0,23.9,Bulanan,E-Wallet,Bertahan
+C00463,52,343000.0,3,17.2,Bulanan,E-Wallet,Bertahan
+C00202,11,476000.0,3,23.0,Bulanan,Transfer,Churn
+C00313,3,205000.0,1,27.1,Dua Tahun,,Bertahan
+C00291,43,65000.0,1,,Bulanan,Transfer,Bertahan
+C00961,36,361000.0,2,59.3,Dua Tahun,,Bertahan
+C00190,48,188000.0,3,25.5,Bulanan,Tunai,Bertahan
+C00764,21,500000.0,0,28.1,Dua Tahun,Tunai,Bertahan
+C00113,2,212000.0,1,3.3,Tahunan,Transfer,Bertahan
+C00950,54,86000.0,1,12.3,Tahunan,Tunai,Bertahan
+C00184,61,249000.0,0,14.9,Bulanan,Transfer,Bertahan
+C00153,48,433000.0,0,21.6,Bulanan,Tunai,Bertahan
+C00825,48,350000.0,2,26.7,Tahunan,E-Wallet,Bertahan
+C00326,30,294000.0,1,4.2,Bulanan,E-Wallet,Bertahan
+C00704,50,102000.0,1,27.9,Tahunan,Transfer,Bertahan
+C00045,23,,2,24.4,Bulanan,E-Wallet,Churn
+C00445,67,324000.0,2,25.2,Bulanan,E-Wallet,Bertahan
+C00788,51,444000.0,1,,Tahunan,E-Wallet,Bertahan
+C00007,52,183000.0,1,32.1,Bulanan,Tunai,Bertahan
+C00251,36,79000.0,2,23.8,Tahunan,Transfer,Bertahan
+C00824,67,295000.0,1,19.0,Bulanan,E-Wallet,Bertahan
+C00076,15,480000.0,1,43.7,Tahunan,Transfer,Churn
+C00513,1,388000.0,1,21.1,Bulanan,Transfer,Churn
+C00941,24,331000.0,3,16.5,Bulanan,Tunai,Bertahan
+C00392,58,168000.0,1,24.3,Bulanan,E-Wallet,Bertahan
+C00896,56,381000.0,2,10.5,Bulanan,E-Wallet,Churn
+C00433,68,339000.0,0,37.9,Bulanan,Tunai,Bertahan
+C00069,22,193000.0,2,24.0,Bulanan,Tunai,Churn
+C00999,43,430000.0,1,43.9,Bulanan,E-Wallet,Churn
+C00168,25,,1,27.9,Bulanan,Transfer,Bertahan
+C00905,44,245000.0,1,14.4,Bulanan,,Bertahan
+C00731,54,485000.0,4,24.2,Tahunan,Transfer,Churn
+C00555,51,492000.0,1,3.8,Bulanan,E-Wallet,Bertahan
+C00367,15,221000.0,1,24.3,Dua Tahun,Tunai,Churn
+C00346,12,218000.0,2,,Dua Tahun,Transfer,Churn
+C00585,999,363000.0,2,,Tahunan,E-Wallet,Churn
+C00536,43,410000.0,4,26.5,Tahunan,Transfer,Churn
+C00399,37,,1,31.4,Bulanan,Transfer,Churn
+C00186,54,83000.0,3,29.6,Dua Tahun,E-Wallet,Bertahan
+C00349,58,312000.0,2,25.6,Bulanan,Transfer,Churn
+C00616,27,193000.0,4,18.4,Tahunan,Transfer,Bertahan
+C00920,59,359000.0,3,36.4,Dua Tahun,E-Wallet,Bertahan
+C00212,3,,2,25.4,Bulanan,Tunai,Bertahan
+C00503,39,136000.0,0,1.0,Dua Tahun,Transfer,Bertahan
+C00538,49,306000.0,3,25.0,Bulanan,Transfer,Churn
+C00176,3,406000.0,6,15.3,Dua Tahun,E-Wallet,Churn
